@@ -5,6 +5,17 @@
 .story {
   background: var(--cream); color: var(--ink); border: 4px solid var(--ink); border-radius: 18px;
   box-shadow: 6px 6px 0 var(--ink); padding: 16px 20px; margin: 0 0 22px;
+  display: flex; gap: 16px; align-items: flex-start;
+}
+.story > div { flex: 1; min-width: 0; }
+.story .thumb { flex: 0 0 150px; }
+.story .thumb img {
+  display: block; width: 150px; height: 100px; object-fit: cover;
+  border: 3px solid var(--ink); border-radius: 12px; background: #eee;
+}
+@media (max-width: 560px) {
+  .story { flex-direction: column; }
+  .story .thumb, .story .thumb img { width: 100%; flex-basis: auto; height: 180px; }
 }
 .story h3 { margin: 0 0 6px; font-size: 21px; line-height: 1.3; }
 .story h3 a { color: var(--ink); text-decoration: none; }
