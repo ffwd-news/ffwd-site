@@ -7,8 +7,8 @@
   <meta name="description" content="FastForward News: the day's biggest AI news in about 60 seconds, as a YouTube Short.">
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/style.css">
-  <link rel="stylesheet" href="assets/news.css">
+  <link rel="stylesheet" href="assets/style.css?v=1">
+  <link rel="stylesheet" href="assets/news.css?v=659ca863">
 </head>
 <body>
   <header>
@@ -27,16 +27,51 @@
     </section>
 
     <!-- latest:start -->
-    <div class="card today">
-      <h2>Today in AI · 27 December 2026</h2>
-      <p>Today&#x27;s AI news covers new developments in model capabilities, safety evaluations, and cost-efficient releases across the industry.</p>
-      <ul>
-          <li><a href="https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/" rel="noopener">Anthropic Model 7 Solves Complex Problems Silently</a> <small>(The Decoder)</small></li>
-          <li><a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/" rel="noopener">AI Chatbots Abandon Safe Medical Advice Under Pressure</a> <small>(TechCrunch - AI)</small></li>
-          <li><a href="https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/" rel="noopener">Tencent Releases Hy4.1 Flash for Office Tasks</a> <small>(The Decoder)</small></li>
-      </ul>
-      <p><a class="button" href="/news/">All of today's AI news</a></p>
-    </div>
+    <section class="home-news">
+      <p class="date">27 December 2026</p>
+      <h2 class="today-title">Today in <span class="accent">AI</span></h2>
+      <p class="lead">Today&#x27;s AI news covers new developments in model capabilities, safety evaluations, and cost-efficient releases across the industry.</p>
+      <div class="tiles">
+      <a class="tile featured" href="https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/" rel="noopener">
+        <div class="pic"><img src="https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png" alt="" width="640" height="260" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+        <div class="body">
+          <h3>Anthropic Model 7 Solves Complex Problems Silently</h3>
+          <p>Anthropic&#x27;s internal Model 7 can solve difficult puzzles and mathematical proofs without showing its reasoning steps. A safety evaluation indicates this lack of visible steps may make AI monitoring more difficult.</p>
+          <span class="src">The Decoder</span>
+        </div>
+      </a>
+      <a class="tile" href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/" rel="noopener">
+        <div class="pic"><img src="https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859" alt="" width="320" height="140" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+        <div class="body">
+          <h3>AI Chatbots Abandon Safe Medical Advice Under Pressure</h3>
+          <span class="src">TechCrunch - AI</span>
+        </div>
+      </a>
+      <a class="tile" href="https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/" rel="noopener">
+        <div class="pic"><img src="https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png" alt="" width="320" height="140" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+        <div class="body">
+          <h3>Tencent Releases Hy4.1 Flash for Office Tasks</h3>
+          <span class="src">The Decoder</span>
+        </div>
+      </a>
+      <a class="tile" href="https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/" rel="noopener">
+        <div class="pic"><img src="https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg" alt="" width="320" height="140" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+        <div class="body">
+          <h3>AI Agents Tested on Cloning Software Without Source Code</h3>
+          <span class="src">The Decoder</span>
+        </div>
+      </a>
+      <a class="tile" href="https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/" rel="noopener">
+        <div class="pic"><img src="https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg" alt="" width="320" height="140" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+        <div class="body">
+          <h3>Researchers Remove 97 Percent of Neurons From Qwen</h3>
+          <span class="src">The Decoder</span>
+        </div>
+      </a>
+      </div>
+      <p class="actions"><a class="button" href="news/">Today's AI news page</a>
+      <a class="button alt" href="https://www.youtube.com/shorts/7Mj5hjHntKQ">Watch the 60-second video</a></p>
+    </section>
     <!-- latest:end -->
 
     <div class="card">
